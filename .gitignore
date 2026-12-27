@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+
+# Generated indexes
+indexes/
+*_index.json
+visual_index.json
+final_visual_index.json
+
+# Generated page images
+page_images/
+
+# User PDFs / private documents
+documents/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Virtual environments
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+*.json
